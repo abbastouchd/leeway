@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leeway Driving School | Professional Driver Training in Jos</title>
+    <meta name="description" content="Master the road with Leeway Driving School. FRSC accredited, professional driving lessons for adults and teens in Jos, Plateau State.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a', // Deep Professional Blue
+                        accent: '#facc15',  // Road-Sign Yellow
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-900 bg-white overflow-x-hidden">
+
+    <!-- NAVIGATION -->
+    <header class="fixed w-full top-0 z-50 glass-header border-b border-slate-200">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-accent font-heading text-xl font-bold">L</div>
+                <span class="text-2xl font-heading font-bold text-primary tracking-tight">Leeway <span class="text-accent">Driving</span></span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link font-medium text-slate-600 hover:text-primary transition-colors">Home</a>
+                <a href="#about" class="nav-link font-medium text-slate-600 hover:text-primary transition-colors">About Us</a>
+                <a href="#services" class="nav-link font-medium text-slate-600 hover:text-primary transition-colors">Services</a>
+                <a href="#contact" class="nav-link font-medium text-slate-600 hover:text-primary transition-colors">Contact</a>
+                <a href="tel:08141298975" class="bg-primary text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-800 transition-all shadow-lg shadow-blue-900/20">Call Now</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-slate-600 p-2">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-20 shadow-xl">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="#home" class="nav-link text-lg font-medium text-slate-600">Home</a>
+                <a href="#about" class="nav-link text-lg font-medium text-slate-600">About Us</a>
+                <a href="#services" class="nav-link text-lg font-medium text-slate-600">Services</a>
+                <a href="#contact" class="nav-link text-lg font-medium text-slate-600">Contact</a>
+                <a href="tel:08141298975" class="bg-primary text-white text-center px-6 py-3 rounded-xl font-bold">Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-slate-50 rounded-bl-[100px] hidden lg:block"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-primary text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-certificate text-accent"></i> FRSC Accredited
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-heading font-extrabold text-slate-900 leading-tight">
+                    Master the Road with <span class="text-primary">Confidence</span> and Precision
+                </h1>
+                <p class="text-lg text-slate-600 leading-relaxed max-w-xl">
+                    Experience the gold standard of driver training in Jos. With over 7 years of excellence, Leeway Driving School delivers professional, affordable, and safe driving lessons tailored to your needs.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services" class="px-8 py-4 bg-primary text-white rounded-full font-bold text-lg hover:bg-blue-800 transition-all shadow-xl shadow-blue-900/30 text-center">
+                        View Our Courses
+                    </a>
+                    <a href="#contact" class="px-8 py-4 bg-white text-slate-700 border-2 border-slate-200 rounded-full font-bold text-lg hover:bg-slate-50 transition-all text-center">
+                        Contact Us
+                    </a>
+                </div>
+                <div class="flex items-center gap-6 pt-4">
+                    <div class="flex -space-x-3">
+                        <img src="https://i.pravatar.cc/100?u=1" class="w-10 h-10 rounded-full border-2 border-white" alt="Student">
+                        <img src="https://i.pravatar.cc/100?u=2" class="w-10 h-10 rounded-full border-2 border-white" alt="Student">
+                        <img src="https://i.pravatar.cc/100?u=3" class="w-10 h-10 rounded-full border-2 border-white" alt="Student">
+                    </div>
+                    <p class="text-sm text-slate-500 font-medium">
+                        <span class="text-slate-900 font-bold">500+</span> students certified in Plateau State
+                    </p>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <img src="leeway-train-cars.jpeg" alt="Leeway Driving School Training Cars" class="w-full h-auto">
+                </div>
+                <!-- Decorative Element -->
+                <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-accent rounded-full -z-10 opacity-20 blur-3xl"></div>
+                <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary rounded-full -z-10 opacity-20 blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="py-12 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center text-center">
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-3xl text-primary"></i>
+                    <span class="font-bold text-slate-700">FRSC Accredited</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-calendar-check text-3xl text-primary"></i>
+                    <span class="font-bold text-slate-700">7+ Years Experience</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-3xl text-primary"></i>
+                    <span class="font-bold text-slate-700">Jos Based</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-3xl text-primary"></i>
+                    <span class="font-bold text-slate-700">Certified Experts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-4xl font-heading font-extrabold text-slate-900">Why Leeway is the <span class="text-primary">Best Choice</span> in Plateau</h2>
+                <p class="text-slate-600 text-lg">We don't just teach you how to pass a test; we train you to be a safe, confident, and responsible driver for life.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-3xl bg-white border border-slate-100 shadow-xl shadow-slate-200/50 hover:border-primary transition-all group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Expert Instructors</h3>
+                    <p class="text-slate-600 leading-relaxed">Our fantastic instructors bring years of patience and precision, ensuring you master every turn and rule of the road.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 rounded-3xl bg-white border border-slate-100 shadow-xl shadow-slate-200/50 hover:border-primary transition-all group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Tailored Training</h3>
+                    <p class="text-slate-600 leading-relaxed">Whether you're a teen starting from scratch or an adult looking for private refinement, we have a course for you.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 rounded-3xl bg-white border border-slate-100 shadow-xl shadow-slate-200/50 hover:border-primary transition-all group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Exclusive Free Perks</h3>
+                    <p class="text-slate-600 leading-relaxed">Every enrollment comes with a Free Driving School Certificate, Learner's Permit, and professional consultancy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="Leeway-road-drive.jpeg" alt="Road Driving Practice in Plateau State" class="rounded-3xl shadow-2xl relative z-10">
+                <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-accent rounded-full -z-10 opacity-30 blur-3xl"></div>
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-4xl font-heading font-extrabold text-slate-900 leading-tight">Our Legacy of <span class="text-primary">Excellence</span></h2>
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Born from a simple but powerful idea: to make high-quality driving education accessible and affordable to everyone in our community. Leeway Driving School has spent over 7 years perfecting a unique approach to learning that prioritizes safety, confidence, and mastery.
+                </p>
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Our top-quality facilities and dedicated training methods have made us the most trusted name in Plateau State. We believe that driving is a life skill that deserves the best guidance, and that's exactly what we provide.
+                </p>
+                <div class="pt-4 flex gap-4">
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-bold text-primary">7+</span>
+                        <span class="text-sm text-slate-500 uppercase font-bold tracking-wide">Years Exp</span>
+                    </div>
+                    <div class="w-px h-12 bg-slate-300"></div>
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-bold text-primary">100%</span>
+                        <span class="text-sm text-slate-500 uppercase font-bold tracking-wide">Accredited</span>
+                    </div>
+                    <div class="w-px h-12 bg-slate-300"></div>
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-bold text-primary">500+</span>
+                        <span class="text-sm text-slate-500 uppercase font-bold tracking-wide">Students</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-4xl font-heading font-extrabold text-slate-900">Our <span class="text-primary">Professional</span> Courses</h2>
+                <p class="text-slate-600 text-lg">Choose the plan that fits your schedule and goals. All our courses include expert guidance and full certification.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Adult Plan -->
+                <div class="relative p-8 rounded-3xl bg-white border border-slate-200 shadow-lg hover:shadow-2xl transition-all group overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-slate-50 rounded-bl-full -z-10"></div>
+                    <h3 class="text-2xl font-bold mb-2">Adult Lessons</h3>
+                    <p class="text-slate-500 mb-6">Perfect for those looking to gain independence on the road.</p>
+                    <div class="flex items-baseline gap-1 mb-8">
+                        <span class="text-4xl font-bold text-slate-900">₦50k</span>
+                        <span class="text-slate-500">/ 3 months</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Comprehensive Theory
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Practical Road Training
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Free Driving Certificate
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Free Learner's Permit
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/2348141298975" class="block text-center py-4 rounded-xl font-bold bg-slate-100 text-primary group-hover:bg-primary group-hover:text-white transition-all">Enroll Now</a>
+                </div>
+
+                <!-- Teen Plan (Featured) -->
+                <div class="relative p-8 rounded-3xl bg-primary text-white shadow-2xl scale-105 z-10 border-4 border-accent">
+                    <div class="absolute top-4 right-4 bg-accent text-primary text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-widest">Popular</div>
+                    <h3 class="text-2xl font-bold mb-2">Teen Classes</h3>
+                    <p class="text-blue-100 mb-6">Safe and structured learning for the next generation of drivers.</p>
+                    <div class="flex items-baseline gap-1 mb-8">
+                        <span class="text-4xl font-bold text-white">₦35k</span>
+                        <span class="text-blue-200">/ 1 month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-blue-100">
+                            <i class="fa-solid fa-check-circle text-accent"></i> Youth-focused Curriculum
+                        </li>
+                        <li class="flex items-center gap-3 text-blue-100">
+                            <i class="fa-solid fa-check-circle text-accent"></i> Extra Safety Focus
+                        </li>
+                        <li class="flex items-center gap-3 text-blue-100">
+                            <i class="fa-solid fa-check-circle text-accent"></i> Free Driving Certificate
+                        </li>
+                        <li class="flex items-center gap-3 text-blue-100">
+                            <i class="fa-solid fa-check-circle text-accent"></i> Free Learner's Permit
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/2348141298975" class="block text-center py-4 rounded-xl font-bold bg-accent text-primary hover:bg-yellow-300 transition-all">Enroll Now</a>
+                </div>
+
+                <!-- Private Plan -->
+                <div class="relative p-8 rounded-3xl bg-white border border-slate-200 shadow-lg hover:shadow-2xl transition-all group overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-slate-50 rounded-bl-full -z-10"></div>
+                    <h3 class="text-2xl font-bold mb-2">Private Lessons</h3>
+                    <p class="text-slate-500 mb-6">One-on-one intensive training for the ultimate driving experience.</p>
+                    <div class="flex items-baseline gap-1 mb-8">
+                        <span class="text-4xl font-bold text-slate-900">₦200k</span>
+                        <span class="text-slate-500">/ 6 months</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Personalized Schedule
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Dedicated Instructor
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Intensive Road Mastery
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-600">
+                            <i class="fa-solid fa-check-circle text-green-500"></i> Priority Support
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/2348141298975" class="block text-center py-4 rounded-xl font-bold bg-slate-100 text-primary group-hover:bg-primary group-hover:text-white transition-all">Enroll Now</a>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="mt-20 p-8 rounded-3xl bg-slate-900 text-white grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-heading font-bold mb-4">More Than Just Lessons</h3>
+                    <p class="text-slate-400 mb-6">We provide a complete ecosystem for your driving journey, from legal permits to digital certifications.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 border border-slate-700">
+                            <i class="fa-solid fa-file-contract text-accent"></i>
+                            <span>Online Driving Certificates</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 border border-slate-700">
+                            <i class="fa-solid fa-id-card text-accent"></i>
+                            <span>Learner's Permits</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 border border-slate-700">
+                            <i class="fa-solid fa-user-tie text-accent"></i>
+                            <span>Personal Instructors</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 border border-slate-700">
+                            <i class="fa-solid fa-comments text-accent"></i>
+                            <span>Free Consultancy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <img src="https://images.unsplash.com/photo-1581092160560-5f4b8342a773?auto=format&fit=crop&w=800&q=80" class="rounded-2xl shadow-2xl" alt="Driving Documentation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <h2 class="text-4xl font-heading font-extrabold text-slate-900">Get In <span class="text-primary">Touch</span> With Us</h2>
+                    <p class="text-slate-600 text-lg">Ready to start your journey? Visit us in Jos or send us a message. We're here to help you every step of the way.</p>
+
+                    <div class="space-y-6">
+                        <!-- Address -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white shadow-sm border border-slate-100">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary text-xl">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="block font-bold text-slate-900">Our Address</span>
+                                <span class="text-slate-600">Shop No 14, Lifeway Shopping Complex, W of Mines, Jos 930261, Plateau</span>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white shadow-sm border border-slate-100">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary text-xl">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="block font-bold text-slate-900">Call Us</span>
+                                <span class="text-slate-600">08141298975</span>
+                            </div>
+                        </div>
+                        <!-- Email -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white shadow-sm border border-slate-100">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary text-xl">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="block font-bold text-slate-900">Email Us</span>
+                                <span class="text-slate-600">leewaydrivingsch@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-2xl border border-slate-100">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Full Name</label>
+                                <input type="text" placeholder="John Doe" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Phone Number</label>
+                                <input type="tel" placeholder="0800 000 0000" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Preferred Course</label>
+                            <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+                                <option>Adult Lessons</option>
+                                <option>Teen Classes</option>
+                                <option>Private Lessons</option>
+                                <option>Other Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-primary text-white rounded-xl font-bold text-lg hover:bg-blue-800 transition-all shadow-lg shadow-blue-900/20">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2 space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-accent font-heading text-xl font-bold">L</div>
+                        <span class="text-2xl font-heading font-bold tracking-tight">Leeway <span class="text-accent">Driving</span></span>
+                    </div>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        The premier driving school in Jos, Plateau State. Delivering high-quality, affordable, and FRSC-accredited training since 2019.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-accent"></i> 08141298975</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-accent"></i> leewaydrivingsch@gmail.com</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-accent"></i> Jos, Plateau State</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+                &copy; 2026 Leeway Driving School. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/2348141298975" target="_blank" class="fixed bottom-6 right-6 z-50 w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center text-white text-3xl shadow-2xl whatsapp-pulse hover:scale-110 transition-transform">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
